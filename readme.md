@@ -13,12 +13,6 @@ practical, privacy‑preserving applications.
 
 ------------------------------------------------------------------------
 
-## **🌐 Production Deployment**
-
-Live demo: **https://hammster.vercel.app/**
-
-------------------------------------------------------------------------
-
 ## **📦 Features**
 
 -   ✔ Next.js frontend for input, proof generation, and visualization\
